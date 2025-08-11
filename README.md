@@ -12,7 +12,7 @@ CLI tool to extract GPS EXIF from an image, print a concise EXIF summary, option
 Most Kali installs already include Python 3 and `exiftool`.
 
 ```bash
-git clone https://github.com/<your-username>/ExifMap.git
+git clone https://github.com/<your-username>/ExifMap.git](https://github.com/k1rasec/ExifMap.git
 cd ExifMap
 python3 exifmap.py /path/to/image.jpg
 ```
